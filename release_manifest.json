@@ -1,0 +1,16 @@
+{
+ "version": "v1.6",
+ "date": "2026-11-28",
+ "game": "007 - Everything or Nothing (Japan) / GENJ13 / GameCube (ISO)",
+ "asset": "EverythingOrNothing_KR_v1.6.xdelta",
+ "asset_size": 101318271,
+ "asset_sha256": "48ddb4368bdb41680861cb6964448378afbb09b0c2e67e965f97b24a68fa6047",
+ "xdelta_options": "xdelta3 -e -0 -S none (no compression)",
+ "source_iso_size": 1459978240,
+ "source_iso_md5": "703522b936e28c37b964e27feec79a01",
+ "source_rvz_md5": "b89c432c6506e1df2d7d3fc5e7bfaa89",
+ "output_iso_size": 1459978240,
+ "output_iso_md5": "a50a1ec324f6e0ca6dec8db14dfe2176",
+ "output_iso_sha1": "7af0e40479eb85556d060636eb5a175f9827c6b1",
+ "output_iso_sha256": "4cb5bf9d71bbe6c9d06c00130730b8fd5eb78bb7e53b0be4499119f8857e9644"
+}
